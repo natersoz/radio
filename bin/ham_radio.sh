@@ -1,10 +1,9 @@
 #!/bin/zsh
-# macOs (OSX) ham radio environment startup
+# ham radio environment startup
 
 
-if [[ "${1}" == "" ]] ; then
-    RADIO_ROOT=~/src/radio
-fi
+# Optional first argument: radio source root (default ~/src)
+RADIO_ROOT=${1:-$HOME/src}
 
 var_munge () {
     eval "value=\"\${$1}\""
@@ -25,13 +24,31 @@ var_print() {
     echo "${1}=${value}"
 }
 
-# Initialize conda explicitly
-source /Users/natersoz/miniconda3/etc/profile.d/conda.sh
+# Python virtual environment, managed by uv
+HR_VENV=${HR_VENV:-$HOME/.venvs/hr}
+HR_PYTHON=${HR_PYTHON:-3.12}
+HR_REQUIREMENTS=$HOME/radio_requirements.txt
 
-CONDA_ENV=hr
-if [[ "${CONDA_DEFAULT_ENV}" != "${CONDA_ENV}" ]] ; then
-    conda deactivate
-    conda activate ${CONDA_ENV}
+# Create the venv and install the requirements the first time.
+# uv does not support editable git URLs (-e git+...), so that line is
+# filtered out and not1mm is installed separately: editable from a local
+# checkout in ${RADIO_ROOT}/not1mm if one exists, otherwise from git.
+if [[ ! -x "${HR_VENV}/bin/python" ]] ; then
+    echo "Creating uv venv ${HR_VENV} (Python ${HR_PYTHON})"
+    uv venv --python "${HR_PYTHON}" "${HR_VENV}"
+    grep -v '^-e git+' "${HR_REQUIREMENTS}" \
+        | uv pip install --python "${HR_VENV}/bin/python" -r -
+    if [[ -d "${RADIO_ROOT}/not1mm" ]] ; then
+        uv pip install --python "${HR_VENV}/bin/python" -e "${RADIO_ROOT}/not1mm"
+    else
+        not1mm_url=$(sed -n 's/^-e git+\(.*\)#egg=not1mm$/git+\1/p' "${HR_REQUIREMENTS}")
+        uv pip install --python "${HR_VENV}/bin/python" "not1mm @ ${not1mm_url}"
+    fi
+fi
+
+if [[ "${VIRTUAL_ENV}" != "${HR_VENV:A}" ]] ; then
+    typeset -f deactivate > /dev/null && deactivate
+    source "${HR_VENV}/bin/activate"
 fi
 
 CDPATH=""
