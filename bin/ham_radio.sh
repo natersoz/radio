@@ -27,7 +27,9 @@ var_print() {
 # Python virtual environment, managed by uv
 HR_VENV=${HR_VENV:-$HOME/.venvs/hr}
 HR_PYTHON=${HR_PYTHON:-3.12}
-HR_REQUIREMENTS=$HOME/radio_requirements.txt
+# radio_requirements.txt sits one level above this script's real location,
+# so this still works when the script is reached through a symlink in ~/bin.
+HR_REQUIREMENTS=${${(%):-%x}:A:h:h}/radio_requirements.txt
 
 # Create the venv and install the requirements the first time.
 # uv does not support editable git URLs (-e git+...), so that line is
@@ -59,7 +61,7 @@ var_munge PATH /opt/hamlib/bin          after
 
 cd ${RADIO_ROOT}
 
-for dev in /dev/cu.SLAB_USBtoUART*; do
+for dev in /dev/cu.SLAB_USBtoUART*(N); do
     [[ -e "$dev" ]] || continue
     port_number="${dev##*/cu.SLAB_USBtoUART}"
     echo "Found device: $dev (number=${port_number})"
@@ -84,3 +86,6 @@ echo "python not1mm"
 alias rigchk='rigctl -m 2 -r localhost:4532 f'
 alias rc='rigchk'
 alias rk='rig_kill.sh'
+
+# This script is sourced (alias hr): don't leave helper variables in the shell.
+unset value HR_VENV HR_PYTHON HR_REQUIREMENTS not1mm_url dev port_number rigctld_pid
