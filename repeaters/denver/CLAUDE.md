@@ -44,13 +44,15 @@ pins; that would imply positions we don't have.
 - Offsets are computed as input minus output. Don't assume standard splits.
 - In the page data, flag `X` is off air and `C` is closed.
 
-## Web map constraints
+## Web map
 
-`dist/index.html` is also hosted as a Claude artifact:
-https://claude.ai/artifact/PbguJnqPPrJ94mJiMYjRQK. Its sandbox blocks remote images and
-map tiles, so the base map is drawn from `data/roads.json` and `data/geo.json`. Scripts may
-load only from a few CDNs, including cdnjs. Keep the page to one file. Rebuilding does not
-update the hosted copy.
+GitHub Pages serves `main` at https://natersoz.github.io/radio/repeaters/denver/dist/, so pushing
+a new `dist/` updates the public map. Keep the page to one self-contained file. The base map is
+drawn from `data/roads.json` and `data/geo.json`, with no map tiles, so it needs no tile
+service or API key.
+
+An older private copy is hosted as a Claude artifact, whose sandbox blocks remote images and
+map tiles: https://claude.ai/artifact/PbguJnqPPrJ94mJiMYjRQK. Pushing does not update it.
 
 ## Next step
 

@@ -1,5 +1,7 @@
 # Colorado repeater map
 
+**[Open the map](https://natersoz.github.io/radio/repeaters/denver/dist/)**
+
 A map of the amateur radio repeaters coordinated by the
 [Colorado Council of Amateur Radio Clubs](https://www.ccarc.net/) (CCARC).
 It opens on Denver and covers the whole state.
@@ -9,14 +11,14 @@ as a table with town names and no coordinates. This project places each entry on
 
 ## Use it
 
-- **`dist/index.html`**: open in a browser. Filter by band or mode, search by town,
-  callsign or frequency, and click a pin for details. It needs a network connection
-  to load Leaflet.
-- **`dist/colorado-repeaters.kml`**: import into
+- **[Web map](https://natersoz.github.io/radio/repeaters/denver/dist/)**: filter by band or mode, search by town, callsign or frequency, and
+  click a pin for details.
+- **[KML file](https://natersoz.github.io/radio/repeaters/denver/dist/colorado-repeaters.kml)**: download it, then import it into
   [Google My Maps](https://www.google.com/mymaps) or Google Earth.
 
-There is also a [hosted copy](https://claude.ai/artifact/PbguJnqPPrJ94mJiMYjRQK),
-private to its owner's Claude account until shared. Rebuilding here does not update it.
+Both are in `dist/`. You can also open `dist/index.html` from a local copy; it needs a
+network connection to load Leaflet. GitHub Pages serves `main`, so the web map updates
+when a new `dist/` is pushed.
 
 ## Limits
 
