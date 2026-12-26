@@ -1,0 +1,10 @@
+{
+  "name": "colorado-repeater-map",
+  "private": true,
+  "description": "Base map data and a local copy of Leaflet for the repeater map",
+  "devDependencies": {
+    "leaflet": "1.9.4",
+    "topojson-client": "3.1.0",
+    "us-atlas": "3.0.1"
+  }
+}

@@ -1,0 +1,477 @@
+cid,call,output,input,location,status,type,mode,access,updated
+3,WB0WDF,53.0300,52.0300,Canon City,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-09-01
+6,W0TX,53.0900,52.0900,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-02-13
+9,KC0CVU,53.1300,51.4300,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+11,W0UPS,145.1150,144.5150,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+12,W0PHC,145.1150,144.5150,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-10-16
+13,KB0VJJ,145.1300,144.5300,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+16,W0CRA,145.1450,144.5450,Denver -- Squaw Mountain,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+17,KB0VJJ,145.1600,144.5600,Walden,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+18,W0CRA,145.1600,144.5600,Colorado Springs -- Cheyenne Mountain,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+20,W0RRZ,145.1750,144.5750,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-04
+24,WT0C,145.2200,144.6200,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-20
+28,KE0SJ,145.2800,144.6800,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+30,KC0CVU,145.2950,144.6950,Salida,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+32,KB0VJJ,145.3100,144.7100,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 88.5:123.0,2025-12-02
+35,KE4GUQ,145.3400,144.7400,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-20
+38,KB0VJJ,145.3550,144.7550,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+41,KB0UDD,145.4000,144.8000,Aurora,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-07-03
+42,KB0VJJ,145.4000,144.8000,Akron,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+43,KA0WUC,145.4150,144.8150,Lamar,Coordinated - On Air,Open,FM Wide,CTCSS 179.9,2026-10-17
+44,KC0CVU,145.4300,144.8300,Trinidad,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+46,KB0VJJ,145.4450,144.8450,Leadville,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+52,WD0EKR,145.4900,144.8900,Canon City,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-09-01
+54,KB5ITS,146.6100,146.0100,Pagosa Springs,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-18
+55,K0RV,146.6100,146.0100,Vail,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-11
+57,N0LAR,146.6100,146.0100,Lamar,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-05-26
+58,KF0WF,146.6250,146.0250,Colorado Springs,Coordinated - On Air,Open,FM Wide,,2026-04-22
+60,KE0NCQ,146.6400,146.0400,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-14
+63,K0ST,146.6550,146.0550,Pueblo,Coordinated - On Air,Open,—,—,2026-04-18
+65,KB0UDD,146.6700,146.0700,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-07-03
+66,K0RV,146.6700,146.0700,Snowmass Village,Coordinated - On Air,Open,—,—,2026-12-11
+67,K0EP,146.6700,146.0700,Durango,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-10-04
+68,N0FH,146.6850,146.0850,Estes Park,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-09-04
+69,NX0G,146.6850,146.0850,Lake George,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-23
+72,W0DK,146.7000,146.1000,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-01
+73,K0EP,146.7000,146.1000,Durango,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-10-04
+74,WB0QMR,146.7000,146.1000,Silverthorne,Coordinated - On Air,Open,"FM Wide,DSTAR,DMR,Fusion","Color 1,CTCSS 107.2",2026-01-02
+75,N0JXN,146.7150,146.1150,Denver,Coordinated - On Air,Open,Fusion,,2026-10-03
+78,W0PHC,146.7300,146.1300,Walsenburg,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-10-16
+80,W0LSD,146.7450,146.1450,Nathrop,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-01
+81,K0ESD,146.7600,146.1600,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-04-18
+82,W0IA,146.7600,146.1600,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+87,W0PHC,146.7900,146.1900,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-10-16
+92,NX0G,146.8200,146.2200,Woodland Park,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-23
+94,KB0VJJ,146.8500,146.2500,Glenwood Springs,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+97,KE0NCQ,146.8800,146.2800,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-14
+98,K0RV,146.8800,146.2800,Glenwood Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-11
+99,W0PHC,146.8800,146.2800,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-10-16
+100,KE0AE,146.8950,146.2950,Stratton,Coordinated - Off Air,Open,FM Wide,CTCSS 103.5,2026-04-12
+101,AB0PC,146.8950,146.2950,Bailey,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-12-23
+103,K0IRP,146.9100,146.3100,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-04-18
+106,W0RRZ,146.9400,146.3400,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-04
+107,W0WYX,146.9400,146.3400,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-20
+108,N0FON,146.9550,146.3550,Holyoke,Coordinated - On Air,Open,FM Narrow,CTCSS 100.0,2026-08-09
+109,AI0ET,146.9700,146.3700,Craig,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2025-12-11
+110,K0ESD,146.9700,146.3700,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+113,KC0KWD,147.0000,147.6000,Greeley,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-04-18
+115,NE0Z,147.0000,147.6000,Pueblo,Coordinated - On Air,Open,FM Wide,,2026-10-03
+117,NX0G,147.0150,147.6150,Cripple Creek,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-23
+120,K0ML,147.0450,147.6450,Northglenn,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-18
+121,KE0AE,147.0600,147.6600,Genoa,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-01-04
+123,KB0VJJ,147.0750,147.6750,Kremmling,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+127,N0SZ,147.1200,147.7200,Conifer,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-12-08
+128,WB0QCL,147.1200,147.7200,Gunnison,Coordinated - On Air,Open,FM Wide,,2026-04-27
+129,K0IRP,147.1350,147.7350,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+131,N0SZ,147.1500,147.7500,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-12-08
+134,AA0SP,147.1800,147.7800,Colorado Springs,Coordinated - On Air,Closed,—,—,2026-04-18
+136,W0LRA,147.1950,147.7950,Loveland,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-13
+137,KD0H,147.2100,147.8100,Steamboat Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-11-13
+141,W0CRA,147.2250,147.8250,Westcreek,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+145,W0ENO,147.2700,147.8700,Longmont,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-19
+146,KB5ITT,147.2700,147.8700,Silverton,Coordinated - On Air,Open,FM Wide,CTCSS 127.3,2026-04-18
+150,KB0VJJ,147.2850,147.8850,Salida,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+151,N0PYY,147.3000,147.9000,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-12-08
+152,K0VQ,147.3000,147.9000,Carbondale,Coordinated - Off Air,Open,FM Wide,CTCSS 107.2,2026-01-31
+154,W0TX,147.3300,147.9300,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-13
+155,KB0VJJ,147.3450,147.9450,Vail,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+156,KB0VJJ,147.3450,147.9450,Durango,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+157,KC0CVU,147.3450,147.9450,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+158,W0QEY,147.3600,147.9600,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+160,KC0CVU,147.3600,147.9600,Lake George,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+162,KB5ITS,147.3750,147.9750,Silverton,Coordinated - On Air,Open,FM Wide,CTCSS 156.7,2026-04-18
+163,W0MOG,147.3900,147.9900,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-19
+165,K0AMA,147.3750,147.9750,Glenwood,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 107.2,2026-04-19
+169,WD0EKR,223.9600,222.3600,Canon City,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-09-01
+171,N0MHU,224.0000,222.4000,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-20
+172,W0IA,224.0200,222.4200,Boulder,Coordinated - On Air,Open,FM Wide,,2026-02-05
+181,N2KNK,224.2600,222.6600,Grand Junction,Coordinated - Off Air,Closed,—,—,2026-12-04
+191,W0UPS,224.5200,222.9200,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+199,N0SZ,224.7400,223.1400,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-12-08
+208,W0CRA,224.9800,223.3800,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+210,W0BTV,423.0000,1243.0000,Boulder,Coordinated - On Air,Open,DVB-T,,2026-10-03
+214,KF0WF,447.0250,442.0250,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-22
+222,W0PHC,447.1750,442.1750,Pueblo,Coordinated - On Air,Open,DMR,Color 1,2026-10-16
+225,W0UPS,447.2750,442.2750,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+228,K0IRP,447.3500,442.3500,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-04-18
+235,NX0G,447.4750,442.4750,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-23
+237,N0SZ,447.5000,442.5000,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-12-08
+239,KB5ITS,447.5250,442.5250,Silverton,Coordinated - On Air,Open,FM Wide,,2026-04-18
+240,WA6IFI,447.5500,442.5500,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-10-17
+242,K0RV,447.6000,442.6000,Glenwood Springs,Coordinated - On Air,Open,FM Wide,CTCSS 156.7,2026-12-11
+249,W0TLM,447.7250,442.7250,Monument,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-10-17
+250,N0SZ,447.7500,442.7500,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-12-08
+251,WD0EKR,447.7500,442.7500,Canon City,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-09-01
+257,WB0TPT,447.9000,442.9000,Denver,Coordinated - On Air,Closed,—,—,2026-09-22
+258,K0FEZ,447.9250,442.9250,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-21
+259,W0PHC,447.9500,442.9500,Pueblo,Coordinated - On Air,Open,"FM Wide,DMR","Color 1,CTCSS 88.5",2026-10-16
+262,KC0CVU,448.0000,443.0000,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+263,W0UPS,448.0250,443.0250,Loveland,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-04-16
+265,KB0VJJ,448.0750,443.0750,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+266,KC0CVU,448.1000,443.1000,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+267,N0PYY,448.1250,443.1250,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-08
+274,N0KG,448.2500,443.2500,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-18
+277,K0IRP,448.3000,443.3000,Colorado Springs,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-04-18
+282,W0CRA,448.4250,443.4250,Westcreek,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+283,K0ESD,448.4500,443.4500,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+284,KC0KWD,448.4750,443.4750,Greeley,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+286,KB0UDD,448.5000,443.5000,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-07-03
+291,W0MOG,448.6000,443.6000,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 114.8,2026-04-19
+293,NX0G,448.6500,443.6500,Woodland Park,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-23
+295,W0CFI,448.6750,443.6750,Denver,Coordinated - On Air,Open,FM Wide,,2025-04-01
+298,KA0TTF,448.7250,443.7250,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-02-02
+302,W0ENO,448.8000,443.8000,Longmont,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-01-19
+305,N0SZ,448.8500,443.8500,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-12-08
+307,W0DK,448.9000,443.9000,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-01
+310,W0GV,448.9750,443.9750,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-19
+311,W0GV,448.9750,443.9750,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-19
+315,NX0G,449.0250,444.0250,Woodland Park,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-01-23
+316,WG0N,449.0500,444.0500,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-02-28
+326,WE0FUN,449.2250,444.2250,Denver,Coordinated - On Air,Open,—,—,2026-02-05
+333,W0TX,449.3500,444.3500,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-13
+337,K1DUN,449.4500,444.4500,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-20
+340,N0LAR,449.5000,444.5000,Lamar,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-05-26
+343,KE0SJ,449.5250,444.5250,Golden,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+345,W0IA,449.5500,444.5500,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+346,W0LRA,449.5750,444.5750,Loveland,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-13
+348,KE0NCQ,449.6000,444.6000,Denver,Coordinated - On Air,Open,Fusion,,2026-01-14
+349,KC0CVU,449.6000,444.6000,Trinidad,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+351,KE0VH,449.6250,444.6250,Golden,Coordinated - On Air,Open,Fusion,,2026-03-23
+355,KC0CVU,449.6500,444.6500,Salida,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+358,KC0CVU,449.7000,444.7000,Lake George,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+360,K0VQ,449.7250,444.7250,Carbondale,Coordinated - On Air,Open,FM Wide,CTCSS 136.5,2026-01-31
+361,KI0GO,449.7500,444.7500,Denver,Coordinated - On Air,Open,DMR,Color 1,2026-04-20
+362,W0TX,449.7750,444.7750,Lakewood,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-02-13
+365,N0FH,449.8000,444.8000,Estes Park,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-09-04
+366,W0WYX,449.8250,444.8250,Broomfield,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-20
+367,W0QEY,449.8500,444.8500,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+368,K0EP,449.8500,444.8500,Durango,Coordinated - On Air,Open,FM Wide,,2026-10-04
+375,W9SL,449.9500,444.9500,Aurora,Coordinated - On Air,Open,FM Wide,CTCSS 77.0,2026-10-23
+382,WB0WDF,1287.7000,1275.7000,Cripple Creek,Coordinated - Off Air,Open,FM Wide,CTCSS 67.0,2026-09-01
+390,W0RRZ,447.2000,442.2000,Montrose,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-04
+414,KN6VV,224.3200,222.7200,Loveland,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+419,N2KNK,449.4000,444.4000,Delta,Coordinated - On Air,Open,FM Wide,CTCSS 131.8,2026-12-04
+421,N0OBA,448.7000,443.7000,Aurora,Coordinated - On Air,Open,"FM Wide,P25","NAC 293,CTCSS 71.9",2026-10-23
+422,K5GF,449.9500,444.9500,Gunnison,Coordinated - On Air,Open,FM Wide,,2026-02-01
+429,KB0TUC,927.7000,902.7000,Canon City,Coordinated - On Air,Open,FM Wide,DCS 114,2026-09-01
+435,N0SZ,448.2250,443.2250,Evergreen,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-12-08
+440,KA0WUC,447.6750,442.6750,Lamar,Coordinated - On Air,Open,FM Wide,"CTCSS 179.9,DCS 205",2026-10-17
+444,WA6IFI,927.7250,902.0250,Colorado Springs,Coordinated - On Air,Open,P25,NAC 293,2026-10-23
+446,KB0VIU,145.3700,144.7700,Hesperus,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+450,W0TX,224.3800,222.7800,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-13
+457,W0CRA,447.5750,442.5750,Denver -- Squaw Mountain,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+461,KC0RBT,447.4500,442.4500,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-18
+462,KB5ITS,147.1500,147.7500,Ignacio,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+463,KB5ITS,145.3250,144.7250,Mancos,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+465,WB0ITG,147.1950,147.7950,Cedaredge,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-12
+479,KD0NU,447.0500,442.0500,Aspen,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-04-19
+482,K0FEZ,146.9850,146.3850,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-21
+484,KA0WUC,927.9000,902.9000,Lamar,Coordinated - On Air,Open,FM Narrow,DCS 205,2026-10-17
+486,N2KNK,449.7000,444.7000,San Miguel County,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-04
+505,W0MOG,927.8000,902.8000,Colorado Springs,Coordinated - On Air,Open,FM Narrow,DCS 116,2026-04-19
+506,KC0CVU,927.8500,902.8500,Colorado Springs,Coordinated - On Air,Open,FM Narrow,DCS 114,2026-10-17
+508,WE0FUN,447.5250,442.5250,,Coordinated - On Air,Open,—,—,2026-12-08
+509,KE0VUW,446.8875,441.8875,Colorado Springs,Coordinated - On Air,Open,DSTAR,,2026-04-18
+511,KC0CVU,446.9125,441.9125,Colorado Springs,Coordinated - On Air,Open,DSTAR,,2026-10-17
+513,WA4CCC,447.4500,442.4500,Winter Park,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2025-12-02
+521,KZ0DEM,147.3300,147.9300,Two Buttes,Coordinated - Off Air,Open,FM Wide,CTCSS 118.8,2026-12-08
+522,AC0KC,224.9600,223.3600,Fort Lupton,Coordinated - Off Air,Open,—,—,2026-09-03
+524,K0EB,449.9250,444.9250,Hudson,Coordinated - Off Air,Open,FM Wide,CTCSS 114.8,2026-04-18
+525,KE0VEV,146.7900,146.1900,Montrose,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-12
+532,KI0MR,147.3300,147.9300,Paonia,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-10
+533,W0QEY,927.9500,902.9500,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+535,W0TX,145.4900,144.8900,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-13
+536,W0TX,448.6250,443.6250,Arvada,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-13
+538,KF0NJS,147.3750,147.9750,Trinidad,Coordinated - Off Air,Open,FM Wide,CTCSS 100.0,2026-10-19
+539,N0PYY,927.7875,902.7875,Golden,Coordinated - On Air,Open,FM Narrow,CTCSS 123.0,2026-12-08
+543,N1UPS,449.3000,444.3000,Westminster,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-19
+549,K7PFJ,446.9875,441.9875,Boulder,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+550,N0SZ,446.9250,441.9250,Deckers,Coordinated - On Air,Open,DMR,Color 8,2026-12-08
+551,KZ0DEM,146.6400,146.0400,Springfield,Coordinated - Off Air,Open,FM Wide,CTCSS 118.8,2026-12-08
+553,KC0CVU,145.3850,144.7850,Colorado Springs,Coordinated - On Air,Open,DSTAR,,2026-10-17
+555,K7PFJ,446.9500,441.9500,Colorado Springs,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+556,N0SZ,446.9375,441.9375,Denver,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+557,W0OX,448.3750,443.3750,Golden,Coordinated - On Air,Closed,—,—,2025-08-23
+558,WA0DE,446.8250,441.8250,Castle Rock,Coordinated - On Air,Open,"FM Narrow,NXDN Ultra Narrow,DSTAR,DMR,P25,NXDN Narrow","Color 1,RAN 1,NAC 293",2026-10-04
+560,WA0MJX,447.0500,442.0500,Denver,Coordinated - On Air,Open,FM Wide,DCS 165,2026-12-08
+561,W0DK,146.6100,146.0100,Boulder,Coordinated - Off Air,Open,FM Wide,CTCSS 100.0,2026-01-01
+562,WE0FUN,449.9750,444.9750,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+565,AB0PC,447.1250,442.1250,Fairplay,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-12-23
+566,KC0CVU,927.9625,902.9625,Salida,Coordinated - On Air,Open,FM Narrow,DCS 114,2026-10-17
+572,K0FNL,447.2000,442.2000,Severance,Coordinated - On Air,Open,FM Wide,CTCSS 82.5,2026-04-19
+573,W0UPS,447.7000,442.7000,Fort Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+581,KE0VEV,146.9100,146.3100,Montrose,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-12
+582,W0TX,447.8250,442.8250,Denver,Coordinated - On Air,Open,FM Narrow,CTCSS 100.0,2026-02-13
+585,W7RF,447.7250,442.7250,Ft Collins,Coordinated - On Air,Open,FM Wide,CTCSS 131.8,2026-04-18
+587,WA2YZT,446.8375,441.8375,Golden,Coordinated - On Air,Open,DMR,Color 7,2026-09-12
+592,K0UPS,449.2500,444.2500,Arvada,Coordinated - Off Air,Open,FM Wide,CTCSS 100.0,2026-04-19
+593,K0RV,147.1500,147.7500,Rulison,Coordinated - Off Air,Open,FM Wide,CTCSS 107.2,2026-12-11
+598,K0ARK,146.8050,146.2050,Gold Hill,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-10-05
+599,N0SZ,445.0500,440.0500,Boulder,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+600,K7PFJ,446.7500,441.7500,Ft Collins,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+603,WE0FUN,446.7375,441.7375,Canon City,Coordinated - On Air,Open,DMR,Color 7,2026-02-05
+607,W0MOG,224.7200,223.1200,Colo Sprs,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-04-19
+610,W0TX,446.7875,441.7875,Arvada,Coordinated - On Air,Open,DMR,Color 1,2026-02-13
+614,KD0RDI,446.7750,441.7750,Trinidad,Coordinated - On Air,Open,DSTAR,,2026-10-17
+616,W0UPS,146.6250,146.0250,Ft Collins,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+617,W0UPS,146.8500,146.2500,Greeley,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+619,KT0L,447.3250,442.3250,Red Feather Lakes,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-02-26
+620,KZ0DEM,446.4500,441.4500,Frick,Coordinated - Off Air,Closed,—,—,2026-12-08
+621,K0UPS,449.2500,444.2500,Limon,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-19
+626,N0SZ,446.8000,441.8000,Denver,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+627,N0SZ,145.1750,144.5750,Denver,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+631,KB5ITS,447.3750,442.3750,Mancos,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+632,KB5ITS,147.1350,147.7350,Durango,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+633,KD0QPG,446.9750,441.9750,Salida,Coordinated - On Air,Open,DSTAR,,2026-10-17
+635,KD0LXQ,147.1050,147.7050,Westcliffe,Coordinated - On Air,Open,FM Wide,CTCSS 118.8,2026-12-08
+637,KC0YWX,449.8000,444.8000,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 118.8,2026-12-08
+639,WE0FUN,448.9750,443.9750,Pueblo,Coordinated - Off Air,Open,—,—,2026-02-05
+640,WE0FUN,447.9750,442.9750,Canon City,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+643,WA0DE,147.1050,147.7050,Simla,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-04
+644,KD0SMZ,449.7750,444.7750,Delta,Coordinated - On Air,Open,FM Wide,CTCSS 173.8,2026-12-24
+646,N0SZ,145.3700,144.7700,Denver,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+655,N2KNK,449.6500,444.6500,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+656,W1VAN,446.7750,441.7750,Fort Collins,Coordinated - On Air,Open,DMR,Color 2,2026-07-15
+660,W0FT,448.2000,443.2000,Ft Morgan,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-01-13
+661,KF5WCW,448.5750,443.5750,Hartsel - Ranch of the Rockies (RORA),Coordinated - Off Air,Open,FM Wide,CTCSS 103.5,2025-04-24
+663,KI0HC,927.8375,902.0250,Golden,Coordinated - On Air,Open,"FM Narrow,P25","NAC 293,CTCSS 100.0,DCS 205",2026-10-23
+667,K0HIB,146.7900,146.1900,Conifer,Coordinated - On Air,Open,FM Wide,CTCSS 156.7,2026-04-20
+670,AC0KQ,447.8500,442.8500,Evergreen,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-12-08
+671,WE0FUN,447.2750,442.2750,Pueblo,Coordinated - On Air,Open,—,—,2026-08-22
+673,WE0FUN,447.2500,442.2500,Fremont Pk,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+674,K0PWO,448.7750,443.7750,Elizabeth,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-02-01
+676,KG5JL,447.3750,442.3750,Trinidad,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-05-14
+677,K0PRA,446.8500,441.8500,Parker,Coordinated - On Air,Open,DSTAR,,2026-04-18
+679,KB0VJJ,147.3900,147.9900,Breckenridge,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+680,N0SZ,145.2350,144.6350,Colo Spr,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+683,N0SZ,446.8125,441.8125,Salida,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+684,WE0FUN,448.1500,443.1500,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-02-05
+685,N0ZSN,449.7500,444.7500,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+687,KC0CVU,1299.7000,1299.7000,Colo Spr,Coordinated - On Air,Open,DSTAR,,2026-10-17
+688,KC0CVU,1287.9125,1275.9125,Colorado Springs,Coordinated - On Air,Open,DSTAR,,2026-10-17
+691,N5UBJ,446.7375,441.7375,Durango,Coordinated - On Air,Open,DMR,Color 6,2026-12-08
+692,W0JZ,146.9100,146.3100,Gold Hill,Coordinated - On Air,Open,,,2026-04-18
+693,N0SZ,445.0625,440.0625,Colo Spr,Coordinated - On Air,Open,DMR,Color 1,2026-12-08
+695,K7PFJ,446.7625,441.7625,Fairplay,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+696,K0RV,446.8625,441.8625,Parachute,Coordinated - On Air,Open,—,—,2026-12-11
+697,KA4EPS,449.3250,444.3250,Woodland Park,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-01-31
+698,WB0WDF,224.7800,223.1800,,Coordinated - Off Air,Open,FM Wide,,2026-09-01
+700,KB0VGD,446.9750,441.9750,Golden,Coordinated - On Air,Open,DMR,Color 2,2026-07-15
+706,W0JRL,447.1750,442.1750,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+708,NC0JW,447.6000,442.6000,Black Forest,Coordinated - On Air,Closed,FM Wide,CTCSS 131.8,2026-04-18
+710,KD0MDP,447.6250,442.6250,Black Forest,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-20
+711,W0FT,448.1750,443.1750,Akron,Coordinated - On Air,Open,"FM Narrow,DMR","Color 7,DCS 023",2026-01-13
+712,N2KNK,448.6500,443.6500,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+714,W1VAN,145.2650,144.6650,Fort Collins,Coordinated - On Air,Open,DMR,Color 2,2026-07-15
+715,NA0PW,447.4500,442.4500,Pueblo West,Coordinated - On Air,Open,Fusion,,2026-04-20
+717,KD0MRC,145.3250,144.7250,Maysville,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-02
+718,WE0FUN,449.9750,444.9750,Salida,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+719,N9GDM,147.2550,147.8550,Denver,Coordinated - On Air,Open,DMR,Color 1,2026-12-08
+720,N0SZ,445.0875,440.0875,Breckenridge,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+725,KD0SSP,448.3500,443.3500,Lakewood,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 225.7,2026-04-18
+726,N0KM,146.6400,146.0400,,Coordinated - On Air,Open,FM Wide,CTCSS 77.0,2026-02-03
+727,N0KM,447.1000,442.1000,Center,Coordinated - On Air,Open,FM Wide,CTCSS 77.0,2026-02-03
+730,KB0VJJ,146.7300,146.1300,Ft Collins,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+731,W1VAN,447.6000,442.6000,Ft Collins,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-07-15
+732,KI0HC,927.7375,902.0250,Parker,Coordinated - On Air,Open,P25,NAC 293,2026-10-23
+733,KB0VJJ,147.2850,147.8850,Winter Park,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+734,N0PKT,449.5250,444.5250,Creede,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+737,KG5JL,147.2700,147.8700,Trinidad,Coordinated - On Air,Open,Fusion,,2026-05-14
+738,N0HQD,447.9000,442.9000,South Fork,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-08-31
+739,K6VGP,449.4000,444.4000,,Coordinated - On Air,Closed,—,—,2025-08-23
+741,KB0BSA,447.3250,442.3250,Elbert,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-06-05
+742,K0MLM,449.8750,444.8750,Eaton,Coordinated - On Air,Closed,—,—,2025-12-11
+743,W0CRA,145.4600,144.8600,Boulder -- Eldorado Mountain,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+744,W0CRA,447.9750,442.9750,Boulder -- Eldorado Mountain,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-01-12
+745,N2KNK,447.6500,442.6500,Gunnison,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+747,WE0FUN,449.9750,444.9750,Westcreek,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-02-05
+748,KI0HG,147.0300,147.6300,Allenspark,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-10-05
+750,KC0CVU,446.7000,441.7000,,Coordinated - On Air,Open,—,—,2026-10-17
+753,KZ0DEM,446.7625,441.7625,,Coordinated - On Air,Open,—,—,2026-12-08
+754,K0PRA,445.0750,440.0750,Parker,Coordinated - On Air,Open,"FM Narrow,DMR",Color 1,2026-04-18
+755,N0SZ,446.8750,441.8750,Westcreek,Coordinated - On Air,Open,DMR,Color 6,2026-12-08
+758,K0AKK,438.0250,433.0250,NE Colo,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-04-23
+759,W0PHC,447.6000,442.6000,Walsenburg,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-10-16
+760,W0BX,446.9125,441.9125,Grand Jct,Coordinated - On Air,Open,DMR,Color 1,2026-04-18
+761,N0SZ,445.1375,440.1375,Durango,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+762,KB0VGD,147.2400,147.8400,Estes Park,Coordinated - Off Air,Open,DMR,Color 2,2026-07-15
+763,K0CGQ,449.6750,444.6750,Westcliffe,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 88.5,2026-04-18
+764,WE0FUN,449.9500,444.9500,DM79,Coordinated - On Air,Open,—,—,2026-02-05
+765,WE0FUN,449.5000,444.5000,DM78jk,Coordinated - On Air,Open,—,—,2026-02-05
+766,WE0FUN,448.2000,443.2000,DM,Coordinated - On Air,Open,—,—,2026-02-05
+767,N0SZ,445.2625,440.2625,Rangely,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+769,KB0VGD,445.1375,440.1375,Greeley,Coordinated - On Air,Open,DMR,Color 2,2026-07-15
+770,KB0VJJ,145.4300,144.8300,Boulder,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2025-12-02
+771,AA0FK,224.4200,222.8200,Aurora,Coordinated - Off Air,Open,FM Wide,CTCSS 123.0,2026-03-02
+774,KD0RG,146.9700,146.3700,"Peetz, CO",Coordinated - Off Air,Open,FM Wide,CTCSS 114.8,2025-04-14
+776,KI0HC,927.8750,902.0250,Bellvue,Coordinated - On Air,Open,P25,NAC 293,2026-10-23
+777,KI0HC,927.9375,902.0250,Indan Hills,Coordinated - On Air,Open,P25,NAC 293,2026-10-23
+778,WA6IFI,927.8625,902.0250,Salida,Coordinated - On Air,Open,P25,NAC 293,2026-10-17
+779,W0QEY,446.7625,441.7625,FORT COLLINS DOWNTOWN,Coordinated - On Air,Open,DMR,Color 8,2026-04-18
+781,KE0GVY,447.6000,442.6000,Kit Carson,Coordinated - On Air,Open,"FM Wide,Fusion",,2026-02-21
+784,W0SKY,927.9750,902.0375,Golden,Coordinated - On Air,Open,"FM Narrow,P25","NAC 293,CTCSS 67.0",2026-03-23
+785,K0SLV,449.6250,444.6250,"Monte Vista, CO",Coordinated - On Air,Open,FM Wide,CTCSS 94.8,2026-08-31
+790,K0PRA,447.2250,442.2250,,Coordinated - On Air,Open,"FM Wide,Fusion",,2026-04-18
+793,W1VAN,145.3250,144.7250,La Salle,Coordinated - Off Air,Open,DMR,Color 2,2026-07-15
+794,KB5ITS,147.1350,147.7350,,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-18
+795,WD0HDR,448.9250,443.9250,La Salle,Coordinated - Off Air,Open,"FM Wide,Fusion",CTCSS 103.5,2026-07-15
+796,W1VAN,147.0900,147.6900,Fort Collins,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 103.5,2026-07-15
+797,WB0SLW,145.2800,144.6800,pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-19
+798,N5UBJ,448.7250,443.7250,Mancos,Coordinated - Off Air,Closed,—,—,2025-03-31
+800,N0FON,445.1625,440.1625,Holyoke,Coordinated - On Air,Open,DMR,Color 7,2026-08-09
+801,N0XLF,147.0750,147.6750,Palmer Lake,Coordinated - On Air,Open,"FM Wide,P25","NAC 293,CTCSS 69.3",2026-10-23
+802,AD0TP,146.8500,146.2500,Colorado Springs,Coordinated - On Air,Open,FM Wide,CTCSS 156.7,2026-05-18
+807,N0SZ,445.2000,440.2000,Fort Collins,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+809,N0SZ,445.1750,440.1750,Fort Collins,Coordinated - On Air,Open,"NXDN Ultra Narrow,DSTAR,DMR,P25,NXDN Narrow","Color 1,RAN 1,NAC 293",2026-12-08
+810,N0SZ,145.3550,144.7550,,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+811,KE0GVY,447.1500,442.1500,Hugo,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 103.5,2026-02-21
+812,KE0GVY,447.6500,442.6500,Limon,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 103.5,2026-02-21
+813,KB0TUC,145.4600,144.8600,Cotopaxi,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-09-01
+815,WA6IFI,927.7625,902.7625,Colorado Springs,Coordinated - On Air,Open,FM Narrow,DCS 114,2026-10-17
+816,WA6IFI,927.8750,902.0250,Raton Pass,Coordinated - On Air,Open,P25,NAC 293,2026-10-17
+818,N2KNK,445.0500,440.0500,"Grand Junction, CO",Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+819,N2KNK,445.0750,440.0750,"Montrose, Colorado",Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+821,N0LAR,147.1500,147.7500,"Lamar, Colorado",Coordinated - On Air,Open,"FM Narrow,DMR","Color 1,CTCSS 123.0",2026-05-26
+822,N2SKY,448.4000,443.4000,Loveland CO,Coordinated - On Air,Open,FM Wide,CTCSS 94.8,2026-03-23
+824,K0PRA,145.2500,144.6500,"Idaho Springs, CO",Coordinated - On Air,Open,FM Wide,"CTCSS 100.0,DCS 223",2026-04-18
+826,W5WCA,448.2500,443.2500,Grand Lake,Coordinated - On Air,Open,Fusion,,2026-08-31
+828,KS0W,145.1750,144.5750,,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+829,N2SKY,449.8500,444.8500,Gardner Rock SE Colorado Springs,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 103.5,2026-03-23
+830,KD0SSP,447.9500,442.9500,Lake Dillon CO,Coordinated - On Air,Open,Fusion,,2026-04-18
+832,KD0SSP,147.2100,147.8100,Moffat TP - Lakewood,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+837,WB0SLW,927.8250,902.8250,,Coordinated - On Air,Open,—,—,2026-04-19
+838,KB0VJJ,145.2500,144.6500,Burlington,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+839,N0SZ,445.0500,440.0500,Burlington,Coordinated - On Air,Open,DMR,Color 6,2026-12-08
+841,N2SKY,449.5750,444.5750,Baculite Mesa,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+843,K0SVT,447.8000,442.8000,Loveland CO,Coordinated - On Air,Open,"FM Wide,Fusion",,2026-03-23
+847,K6TDX,449.8250,444.8250,,Coordinated - On Air,Open,FM Wide,,2026-08-31
+849,AB0RR,445.1250,440.1250,,Coordinated - On Air,Closed,—,—,2026-12-23
+850,K3NI,146.7600,146.1600,Marble CO,Coordinated - On Air,Open,—,—,2026-04-22
+851,KA0Z,147.3450,147.9450,"Stoneham, CO",Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+854,KD0SBN,447.9000,442.9000,,Coordinated - On Air,Open,"FM Wide,Fusion",DCS 023,2026-04-18
+855,N0SZ,446.9625,441.9625,Cedarwood,Coordinated - On Air,Open,DMR,Color 8,2026-12-08
+856,W0NED,448.5500,443.5500,Near the Mountain Research Station,Coordinated - On Air,Open,FM Wide,CTCSS 141.3,2026-04-30
+859,N0SZ,446.9875,441.9875,Downtown Pueblo,Coordinated - On Air,Open,DMR,Color 8,2026-12-08
+860,N2SKY,447.4250,442.4250,,Coordinated - On Air,Open,Fusion,,2026-03-23
+861,AB0PC,147.0900,147.6900,Fairplay CO,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-12-23
+862,AD0TP,447.7750,442.7750,"South of Falcon, CO",Coordinated - On Air,Open,FM Wide,CTCSS 156.7,2026-05-18
+863,N2KNK,447.1750,442.1750,Grand Junction,Coordinated - On Air,Open,"FM Wide,NXDN Ultra Narrow","RAN 11,CTCSS 151.4",2026-12-04
+864,AI0ET,449.1250,444.1250,Steamboat Springs,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2025-12-11
+865,AI0ET,447.3500,442.3500,Steamboat Springs,Coordinated - On Air,Open,Fusion,,2025-12-11
+866,AI0ET,147.1800,147.7800,Craig,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2025-12-11
+867,AI0ET,146.7300,146.1300,Meeker,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2025-12-11
+868,AI0ET,445.0625,440.0625,Craig,Coordinated - On Air,Open,DMR,Color 1,2025-12-11
+869,AI0ET,447.2000,442.2000,Craig,Coordinated - On Air,Open,Fusion,,2025-12-11
+870,KA0WUC,423.0000,423.0000,"Lamar, Colorado",Coordinated - On Air,Open,—,—,2026-10-17
+873,KJ7OIX,447.0250,442.0250,,Coordinated - On Air,Open,—,—,2026-04-20
+874,N2SKY,447.4250,442.4250,Steamboat Springs,Coordinated - On Air,Open,"FM Wide,Fusion",,2026-03-23
+875,AI0ET,145.2500,144.6500,,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2025-12-11
+878,N2KNK,447.6500,442.6500,Meeker,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+880,WA0TQG,1255.0000,423.0000,,Coordinated - On Air,Open,ATV,,2026-10-04
+881,WA0TQG,423.0000,1255.0000,,Coordinated - On Air,Open,DVB-T,,2026-10-04
+883,N0ONL,146.9250,146.3250,Ft. Morgan,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-03-23
+885,N2SKY,448.4000,443.4000,Buena Vista,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+886,KB5YZB,447.1000,442.1000,"39.69550411958876, -104.70373849554632",Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-05-31
+887,W0UPS,449.5000,444.5000,"Grover, CO",Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-16
+888,N2SKY,447.4250,442.4250,Akron,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+890,AA0FK,447.4000,442.4000,,Coordinated - Off Air,Open,"FM Wide,Fusion",,2026-03-02
+891,W1VAN,449.9000,444.9000,Fort Collins,Coordinated - Off Air,Open,"FM Wide,Fusion",CTCSS 103.5,2026-07-15
+893,WD0ESY,445.1125,440.1125,,Coordinated - On Air,Open,—,—,2026-01-01
+899,K0TNG,447.3750,442.3750,"Parker, CO",Coordinated - On Air,Open,FM Wide,CTCSS 114.8,2026-09-29
+901,AE0LE,146.7900,146.1900,Wray,Coordinated - On Air,Open,FM Wide,,2026-03-26
+902,WA0DE,445.0875,440.0875,Highlands Ranch,Coordinated - On Air,Open,DMR,Color 1,2026-10-04
+905,WA0DE,445.1875,440.1875,"Elbert, Colorado",Coordinated - On Air,Open,DMR,Color 1,2026-10-04
+906,K0NR,447.7250,442.7250,,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+910,N2SKY,447.9500,442.9500,Pagosa Springs,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+912,KS0W,447.4000,442.4000,,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-04-18
+914,KG0RP,446.9625,441.9625,Silverthorne,Coordinated - On Air,Open,DMR,Color 11,2026-04-24
+915,N2SKY,448.7500,443.7500,Vail,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+916,N0SZ,445.2750,440.2750,Cedar Point,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+917,KG0RP,445.2625,440.2625,,Coordinated - On Air,Open,DMR,Color 7,2026-04-24
+918,N2KNK,449.9250,444.9250,PARACHUTE,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+919,KB0VJJ,147.2850,147.8850,Sterling,Coordinated - Off Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+920,N0SZ,445.1000,440.1000,Sterling,Coordinated - On Air,Open,DMR,Color 8,2026-12-08
+921,KB0VJJ,145.4300,144.8300,Denver,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+924,W0MIL,927.9125,902.9125,"Fairplay, CO",Coordinated - Off Air,Open,"FM Narrow,P25",NAC 293,2026-04-20
+925,W0MIL,224.8800,223.2800,"Fairplay, CO",Coordinated - Off Air,Open,FM Wide,CTCSS 107.2,2026-04-20
+926,KE0GVY,446.7375,441.7375,LIMON,Coordinated - On Air,Open,DMR,Color 8,2026-02-21
+927,W1VAN,927.8125,902.8125,Fort Collins,Coordinated - On Air,Open,"FM Narrow,DMR,P25","Color 2,NAC 293,CTCSS 103.5",2026-07-15
+928,KB0VJJ,147.3750,147.9750,Cedar Point,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2025-12-02
+930,N6JPH,446.7500,441.7500,,Coordinated - On Air,Open,DMR,Color 1,2026-04-21
+936,KY5O,449.5000,444.5000,"Silverton, Colorado",Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-04-23
+937,N2SKY,448.2750,443.2750,Parker CO,Coordinated - On Air,Open,Fusion,,2026-03-23
+938,K0OJ,449.7250,444.7250,,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 127.3,2026-07-15
+939,K0MLG,447.4750,442.4750,Wellington,Coordinated - On Air,Closed,"FM Wide,Fusion",,2026-10-17
+940,AB8ZZ,146.8050,146.2050,Monte Vista,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 107.2,2026-08-31
+941,NC2WX,447.2000,442.2000,Baculite Mesa,Coordinated - Off Air,Open,Fusion,,2026-10-20
+942,W0SUN,439.4750,434.4750,Denver,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 146.2,2025-12-13
+943,KC0CVU,448.5500,443.5500,Pueblo,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-10-17
+944,N2SKY,449.5750,444.5750,Leadville CO,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+946,AD0A,449.6750,444.6750,Arvada CO,Coordinated - On Air,Open,Fusion,,2025-12-29
+947,N2PDQ,927.9250,902.0125,,Coordinated - On Air,Open,FM Narrow,CTCSS 100.0,2026-10-17
+951,K0SLV,447.1500,442.1500,Alamosa Colorado 81101,Coordinated - On Air,Open,FM Wide,CTCSS 94.8,2026-08-31
+953,KJ5BDH,448.9500,443.9500,"Evergreen, Colorado",Coordinated - On Air,Open,FM Wide,CTCSS 77.0,2026-08-31
+956,NX0G,224.2400,222.6400,"Cripple Creek, CO",Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-01-23
+957,N2KNK,449.8750,444.8750,"Glenwood Springs, Colorado",Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+959,N2SKY,447.4250,442.4250,Montrose CO,Coordinated - On Air,Open,Fusion,,2026-03-23
+960,KB5YZB,449.0000,444.0000,"Aurora, Colorado",Coordinated - On Air,Open,FM Wide,CTCSS 114.8,2026-05-31
+961,N2SKY,449.5750,444.5750,BlackRidge Mountain,Coordinated - On Air,Open,Fusion,,2026-03-23
+964,KG0RP,439.8000,434.8000,"Loveland, CO",Coordinated - On Air,Open,DMR,Color 11,2026-04-24
+965,N2SKY,447.9500,442.9500,Cedar Mountain Craig CO,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+967,N0SDC,147.2100,147.8100,,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-12-01
+969,N0AOL,449.6500,444.6500,Fort Collins,Coordinated - On Air,Closed,"FM Wide,Fusion",,2026-01-31
+970,K0MLG,146.6550,146.0550,,Coordinated - On Air,Open,—,—,2026-10-17
+971,W0PIH,439.4000,434.4000,,Coordinated - On Air,Closed,—,—,2026-01-02
+972,KD0SBN,145.3550,144.7550,,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 107.2,2026-04-18
+973,N2SKY,447.6750,442.6750,Prospect Mtn Estes Park CO,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+975,W0PHC,224.2600,222.6600,Pueblo Colorado-Baculite Mesa,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-02-17
+979,N2KNK,447.2500,442.2500,GRAND JUNCTION WEST,Coordinated - On Air,Open,FM Wide,CTCSS 151.4,2026-12-04
+980,W0CTS,449.2000,444.2000,,Coordinated - On Air,Open,FM Wide,CTCSS 162.2,2026-05-26
+982,W0MIL,145.4150,144.8150,"Fairplay, CO 80440",Coordinated - Off Air,Open,—,—,2026-04-20
+983,W0MIL,224.3000,222.7000,"Bailey, CO 80421",Coordinated - Off Air,Open,—,—,2026-04-20
+985,N2SRK,445.1000,440.1000,"Parker, Colorado",Coordinated - On Air,Open,DSTAR,,2026-04-15
+986,KA0WUC,146.6700,146.0700,withhold,Coordinated - On Air,Open,—,—,2026-10-17
+992,W0MTS,145.1150,144.5150,MEEKER,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-12-04
+993,N0SZ,445.1250,440.1250,Karval,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+994,N0SZ,446.9750,441.9750,Frick,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+995,N0AVH,449.6250,444.6250,La Junta CO,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-01-01
+996,K0RPC,145.2650,144.6650,Karval CO,Coordinated - On Air,Open,—,—,2026-12-08
+997,KN6VV,447.6500,442.6500,Loveland,Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 100.0,2026-04-18
+1000,KB9UZO,147.0300,147.6300,"Peyton,CO",Coordinated - On Air,Open,"FM Narrow,FM Wide",CTCSS 250.3,2026-11-25
+1001,N2KNK,447.8750,442.8750,GRAND JUNCTION WEST,Coordinated - On Air,Open,FM Wide,,2026-12-04
+1002,WE0FUN,447.5250,442.5250,,Coordinated - On Air,Open,—,—,2026-02-05
+1003,K7PFJ,445.0625,440.0625,"Firestone, CO",Coordinated - On Air,Open,DMR,Color 6,2026-08-31
+1004,KB9UZO,447.8750,442.8750,"Peyton, CO",Coordinated - On Air,Open,"FM Narrow,FM Wide",CTCSS 250.3,2026-03-26
+1006,N0AVH,146.7000,146.1000,La Junta,Coordinated - On Air,Open,"FM Narrow,FM Wide,DMR","Color 5,CTCSS 123.0",2026-12-08
+1007,K6KJ,446.8625,441.8625,"Monument, CO",Coordinated - On Air,Open,—,—,2026-04-19
+1008,W1VAN,439.4500,434.4500,,Coordinated - On Air,Open,—,—,2026-07-15
+1010,KB9UZO,145.2650,144.6650,"Yuma, Colorado",Coordinated - On Air,Open,"FM Narrow,FM Wide",CTCSS 250.3,2026-07-14
+1011,N0SZ,445.1625,440.1625,"La Junta, CO",Coordinated - On Air,Open,DMR,Color 6,2026-12-08
+1012,KB9UZO,447.1000,442.1000,,Coordinated - On Air,Open,"FM Narrow,FM Wide",CTCSS 250.3,2026-03-26
+1013,N0ONL,145.2950,144.6950,Sterling,Coordinated - On Air,Open,"FM Wide,DMR","Color 1,CTCSS 100.0",2026-03-23
+1014,N2SKY,449.5500,444.5500,Sterling,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+1015,KC0AUX,224.9400,223.3400,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 127.3,2026-10-24
+1016,AE0LE,29.6800,29.5800,"Wray, Colorado",Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-03-26
+1017,KF0KBL,439.2500,434.2500,,Coordinated - On Air,Open,"FM Narrow,FM Wide,DSTAR",CTCSS 88.5,2026-01-31
+1018,N0LAK,449.2000,444.2000,Alamosa,Coordinated - On Air,Open,FM Wide,CTCSS 131.8,2026-03-16
+1019,N0LAK,449.6000,444.6000,South Fork,Coordinated - On Air,Open,FM Wide,CTCSS 131.8,2026-03-16
+1022,W0SKY,927.9875,902.0375,Loveland,Coordinated - On Air,Open,—,—,2026-03-23
+1024,K6IG,439.4500,434.4500,"Colorado Springs, Colorado",Coordinated - On Air,Open,"DMR,Fusion",Color 1,2026-08-12
+1027,K0PRA,448.5250,443.5250,Elizabeth,Coordinated - On Air,Open,FM Wide,CTCSS 123.0,2026-04-18
+1029,K0FNL,147.0600,147.6600,"Greeley, CO",Coordinated - On Air,Open,FM Wide,CTCSS 82.5,2026-04-19
+1030,AE0LE,145.1150,144.5150,Cope,Coordinated - On Air,Open,FM Wide,,2026-03-26
+1031,AE0SP,449.3750,444.3750,"Canon City, CO",Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-02-17
+1032,N0SZ,145.3850,144.7850,Red Feathers,Coordinated - On Air,Open,DMR,Color 7,2026-12-08
+1033,W0UPS,447.1250,442.1250,Red Feathers,Coordinated - On Air,Open,FM Wide,CTCSS 100.0,2026-06-09
+1034,N2SKY,447.0500,442.0500,La Veta Pass,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-03-23
+1036,KB5JR,448.8750,443.8750,Montrose,Coordinated - On Air,Open,—,—,2026-11-09
+1037,AB8ZZ,439.3500,434.3500,Monte Vista,Coordinated - On Air,Open,—,—,2026-04-24
+1038,W8XAL,448.7250,443.7250,Downtown Greeley,Coordinated - On Air,Open,FM Wide,CTCSS 131.8,2026-08-31
+1040,K0VQ,147.3000,147.9000,"CORTEZ,CO",Coordinated - On Air,Open,"FM Wide,Fusion",CTCSS 107.2,2026-08-31
+1042,K0AKK,224.6000,223.0000,,Coordinated - On Air,Open,—,—,2026-04-23
+1043,N2SKY,449.5750,444.5750,Crook,Coordinated - On Air,Open,FM Wide,CTCSS 103.5,2026-08-31
+1046,K0AKK,449.3750,444.3750,Loveland,Coordinated - On Air,Open,FM Wide,CTCSS 88.5,2026-04-23
+1052,W0RRZ,449.3000,444.3000,Grand Junction,Coordinated - On Air,Open,FM Wide,CTCSS 107.2,2026-12-04
+1053,W0RRZ,449.9500,444.9500,"LOMA, COLORADO",Coordinated - On Air,Open,—,—,2026-12-04
+1054,KE0VEV,449.9000,444.9000,Montrose,Coordinated - On Air,Open,—,—,2026-12-12
+1055,N2SKY,147.2400,147.8400,Vail,Coordinated - On Air,Open,—,—,2026-09-28

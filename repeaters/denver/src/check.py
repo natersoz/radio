@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Open the built map in Chrome, test it, and save screenshots to data/raw/."""
+import csv
+import xml.dom.minidom
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+SHOTS = ROOT / "data" / "raw"
+LEAFLET = ROOT / "node_modules" / "leaflet" / "dist"
+
+
+def main():
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    rows = list(csv.DictReader(open(ROOT / "data" / "repeaters.csv", newline="", encoding="utf-8")))
+    pins = xml.dom.minidom.parse(str(ROOT / "dist" / "colorado-repeaters.kml")).getElementsByTagName("Placemark")
+    assert pins, "KML has no placemarks"
+    call = "W0TX"
+    want = sum(r["call"] == call and "Off Air" not in r["status"] for r in rows)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(channel="chrome")
+        for name, w, h, scheme in (("desktop", 1280, 800, "light"), ("phone", 390, 844, "dark")):
+            page = browser.new_page(viewport={"width": w, "height": h}, color_scheme=scheme)
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            if LEAFLET.exists():  # use the local copy, so this also works offline
+                page.route("**/leaflet.min.js", lambda r: r.fulfill(path=LEAFLET / "leaflet.js"))
+                page.route("**/leaflet.min.css", lambda r: r.fulfill(path=LEAFLET / "leaflet.css"))
+            page.goto((ROOT / "dist" / "index.html").as_uri(), wait_until="domcontentloaded")
+            page.wait_for_selector(".pin")
+            page.screenshot(path=SHOTS / f"{name}.png")
+            assert page.evaluate("document.documentElement.scrollWidth") <= w, "page scrolls sideways"
+            page.fill("#q", call)
+            page.wait_for_timeout(700)
+            got = page.locator(".r").count()
+            assert got == want, f"search for {call}: {got} shown, {want} expected"
+            assert not errors, errors
+        browser.close()
+    print(f"OK: {len(rows)} repeaters, {len(pins)} KML pins, {call} search shows {want}")
+
+
+if __name__ == "__main__":
+    main()
