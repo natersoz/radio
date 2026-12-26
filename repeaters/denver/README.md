@@ -59,7 +59,7 @@ If the download fails, save the list page from a browser and run
 
 ```sh
 npm install                  # optional: lets the check run offline
-python src/check.py          # needs Google Chrome
+python src/check.py          # needs Chrome or Brave
 ```
 
 ## Files
@@ -74,7 +74,7 @@ python src/check.py          # needs Google Chrome
 | `src/build.py` | Builds both maps |
 | `src/page.html` | Web map template |
 | `src/basemap.py`, `src/counties.js` | Rebuild the base map; rarely needed |
-| `src/check.py` | Tests the built map in Chrome |
+| `src/check.py` | Tests the built map in Chrome or Brave |
 
 ## Sources
 

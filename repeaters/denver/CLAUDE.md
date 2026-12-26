@@ -7,7 +7,7 @@ Turns CCARC's public repeater list into a web map and a KML file. See README.md 
 ```sh
 python src/fetch_ccarc.py    # refresh data/repeaters.csv from CCARC
 python src/build.py          # rebuild dist/
-python src/check.py          # test the result (needs Google Chrome)
+python src/check.py          # test the result (needs Chrome or Brave)
 ```
 
 Use the uv-managed `hr` venv: `~/.venvs/hr/bin/python`, Python 3.12. Install packages with

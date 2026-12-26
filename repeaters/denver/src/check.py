@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
-"""Open the built map in Chrome, test it, and save screenshots to data/raw/."""
+"""Open the built map in Chrome or Brave, test it, and save screenshots to data/raw/.
+
+Set BROWSER_PATH to use a different Chromium-based browser.
+"""
 import csv
+import os
+import shutil
+import sys
 import xml.dom.minidom
 from pathlib import Path
 
@@ -9,9 +15,27 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = ROOT / "data" / "raw"
 LEAFLET = ROOT / "node_modules" / "leaflet" / "dist"
+MAC_BROWSERS = ("Google Chrome", "Brave Browser", "Chromium")
+LINUX_BROWSERS = ("google-chrome", "brave-browser", "chromium")
+
+
+def find_browser():
+    if os.environ.get("BROWSER_PATH"):
+        return os.environ["BROWSER_PATH"]
+    for name in MAC_BROWSERS:
+        for apps in (Path("/Applications"), Path.home() / "Applications"):
+            exe = apps / f"{name}.app" / "Contents" / "MacOS" / name
+            if exe.exists():
+                return str(exe)
+    for name in LINUX_BROWSERS:
+        if shutil.which(name):
+            return shutil.which(name)
+    sys.exit("No Chrome, Brave or Chromium found. Set BROWSER_PATH to the browser's executable.")
 
 
 def main():
+    exe = find_browser()
+    print("Using", exe)
     SHOTS.mkdir(parents=True, exist_ok=True)
     rows = list(csv.DictReader(open(ROOT / "data" / "repeaters.csv", newline="", encoding="utf-8")))
     pins = xml.dom.minidom.parse(str(ROOT / "dist" / "colorado-repeaters.kml")).getElementsByTagName("Placemark")
@@ -19,7 +43,7 @@ def main():
     call = "W0TX"
     want = sum(r["call"] == call and "Off Air" not in r["status"] for r in rows)
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel="chrome")
+        browser = p.chromium.launch(executable_path=exe)
         for name, w, h, scheme in (("desktop", 1280, 800, "light"), ("phone", 390, 844, "dark")):
             page = browser.new_page(viewport={"width": w, "height": h}, color_scheme=scheme)
             errors = []
