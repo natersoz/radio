@@ -1,0 +1,8 @@
+# WWARA's files are copyrighted: no redistribution without written permission.
+# dist/ contains their data too.
+data/wwara/
+
+data/raw/
+node_modules/
+__pycache__/
+.DS_Store

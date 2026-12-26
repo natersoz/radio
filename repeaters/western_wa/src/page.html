@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Western Washington repeater map</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--out:light-dark(#bfdde3,#0a161d);--land:light-dark(#fbfbf2,#16292f);--ink:light-dark(#13242e,#e8efe9);--dim:light-dark(#4c5e66,#a5b7ba);--line:light-dark(#cdd3c6,#2d444b);--road:light-dark(#c98d63,#80583e);--pin:light-dark(#c70f70,#ff6bb4);--pinink:light-dark(#fff,#1b0a13);--field:light-dark(#fff,#0f2027)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:16px/1.45 Overpass,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--pin);outline-offset:2px}
+a{color:var(--pin)}
+main{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);height:100vh;height:100dvh}
+#panel{display:flex;flex-direction:column;border-right:1px solid var(--line);height:100%;overflow:hidden}
+#top{padding:18px 18px 12px;border-bottom:1px solid var(--line)}
+h1{font-size:28px;line-height:1.05;font-weight:800;margin:0 0 12px}
+#q,#mode{width:100%;height:44px;border:1px solid var(--dim);border-radius:6px;background:var(--field);padding:0 12px}
+.row{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.row button,#back{height:44px;padding:0 10px;border:1px solid var(--dim);border-radius:6px;background:var(--field);cursor:pointer}
+.row button[aria-pressed=true]{background:var(--pin);border-color:var(--pin);color:var(--pinink);font-weight:600}
+#mode{flex:1 1 150px;width:auto}.row label{display:flex;align-items:center;gap:8px;min-height:44px}.row input{width:20px;height:20px;accent-color:var(--pin)}
+#list{overflow:auto;flex:1;padding:0 18px 24px}
+#sum{margin:12px 0 0;color:var(--dim);font-size:15px}
+#list h2{font-size:19px;line-height:1.2;margin:20px 0 2px}#list h2 button{all:unset;cursor:pointer;padding:6px 0}#list h2 button:focus-visible{outline:3px solid var(--pin)}
+.note{font-size:14px;color:var(--dim);margin:0 0 4px}
+.r{display:grid;grid-template-columns:104px minmax(0,1fr);gap:2px 10px;padding:9px 0;border-top:1px solid var(--line)}
+.r b{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}.r small{font-size:14px;color:var(--dim);display:block}.r a{align-self:start;padding:4px 0 12px 8px;font-size:14px}
+#wrap{position:relative;height:100%}#map{position:absolute;inset:0;background:var(--out);font:inherit;z-index:0}
+.co{fill:var(--land);stroke:var(--dim);stroke-width:.7}.cy{fill:none;stroke:var(--line);stroke-width:1}.bd{fill:none;stroke:var(--dim);stroke-width:1.5}
+.r0,.r1,.r2,.r3,.r4{fill:none;stroke:var(--road);stroke-linecap:round}.r0{stroke-width:3.5}.r1{stroke-width:2}.r2{stroke-width:1;opacity:.75}.r3{stroke-width:.8;opacity:.5}.r4{stroke:var(--dim);stroke-width:1;stroke-dasharray:4 4;opacity:.7}
+.pin{display:grid;place-items:center;border-radius:50%;background:var(--pin);color:var(--pinink);font-weight:800;font-size:14px;line-height:1;border:2px solid var(--land);padding-top:2px}
+.pin.site{border-radius:50% 50% 50% 0;transform-origin:center}.pin.odd{background:var(--land);color:var(--pin);border:3px dashed var(--pin)}.pin.on{outline:4px solid var(--ink)}
+.lb{white-space:nowrap;font-size:14px;color:var(--ink);text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 3px var(--land);pointer-events:none!important;text-align:center;line-height:18px}
+.lb.p{font-weight:600}.sh{white-space:nowrap;font-size:13px;font-weight:600;line-height:18px;text-align:center;background:var(--land);border:1px solid var(--road);border-radius:4px;color:var(--ink);pointer-events:none!important;padding-top:1px}
+.leaflet-bar a{background:var(--field);color:var(--ink);border-color:var(--line)}.leaflet-bar a:hover{background:var(--land);color:var(--ink)}.leaflet-touch .leaflet-bar a{width:44px;height:44px;line-height:44px}
+.leaflet-container .leaflet-control-attribution{background:var(--land);color:var(--dim);font-size:13px}.leaflet-control-attribution a{color:var(--ink)}
+@media(max-width:760px){main{display:block;height:auto}#panel{display:contents}#wrap{height:58vh;border-block:1px solid var(--line)}#list{overflow:visible}main{display:flex;flex-direction:column}#top{order:1;border:0}#wrap{order:2;flex:none}#list{order:3}h1{margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<main><section id="panel"><div id="top"><h1>Western Washington repeater map</h1>
+<input id="q" type="search" placeholder="Town, callsign or frequency" aria-label="Search town, callsign or frequency">
+<div class="row" id="bands" role="group" aria-label="Band"></div>
+<div class="row"><select id="mode" aria-label="Mode"></select></div></div>
+<div id="list"></div></section>
+<div id="wrap"><div id="map" aria-label="Map of repeaters"></div></div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const F={band:'All',sel:null};
+const bandOf=f=>f>=144&&f<148?'2 m':f>=420&&f<450?'70 cm':f>=219&&f<225?'1.25 m':'Other';
+const RP=D.reps.map(r=>({call:r[0],out:r[1],inp:r[2],mode:r[3],acc:r[4],exp:r[5],old:r[6],p:r[7],by:r[8],band:bandOf(r[1])}));
+const PL=D.sites.map((p,i)=>({i,name:p[0],lat:p[1],lon:p[2],area:p[3],doubt:p[4]}));
+const fq=f=>{let s=f.toFixed(4);return s.endsWith('0')?s.slice(0,-1):s};
+const MODES=[['','All modes'],['FM','FM analog'],['DMR','DMR'],['Fusion','System Fusion'],['D-STAR','D-STAR'],['P25','P25'],['ATV','Amateur TV']];
+$('mode').innerHTML=MODES.map(m=>`<option value="${m[0]}">${m[1]}</option>`).join('');
+$('bands').innerHTML=['All','2 m','70 cm','1.25 m','Other'].map(b=>`<button type="button" id="b-${b.replace(/\W/g,'')}" data-b="${b}">${b}</button>`).join('');
+try{const s=JSON.parse(localStorage.getItem('wwrpt')||'{}');if(s.band)F.band=s.band;$('q').value=s.q||'';$('mode').value=s.mode||''}catch(e){}
+
+const map=L.map('map',{minZoom:6,maxZoom:13,zoomControl:false,maxBounds:[[44.9,-126],[49.9,-119.7]],zoomSnap:.5,attributionControl:true});
+L.control.zoom({position:'topright'}).addTo(map);
+map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>').addAttribution('Repeaters © <a href="https://www.wwara.org/">WWARA</a>. Roads: Natural Earth. Shoreline: GSHHG');
+map.setView([47.55,-122.25],innerWidth<760?8:8.5);
+const rn=L.svg({padding:.4}),o=c=>({renderer:rn,className:c,interactive:false,smoothFactor:1});
+L.polygon(D.geo.land,{...o('co'),fill:true,fillOpacity:1}).addTo(map);L.polyline(D.geo.borders,o('bd')).addTo(map);L.polyline(D.geo.counties,o('cy')).addTo(map);
+for(const k of[4,3,2,1,0])L.polyline(D.roads.filter(r=>r[0]===k).flatMap(r=>r[2]),o('r'+k)).addTo(map);
+
+const pins=L.layerGroup().addTo(map),labs=L.layerGroup().addTo(map);let shown=new Map(),groups=[];
+const norm=s=>s.toLowerCase().replace(/\bmount(ain)?\b/g,'mt').replace(/\bmtn\b/g,'mt');
+function match(){const q=norm($('q').value.trim()),m=$('mode').value;
+ return RP.filter(r=>(F.band==='All'||r.band===F.band)&&(!m||r.mode.includes(m))&&(!q||norm(PL[r.p].name+' '+PL[r.p].area+' '+r.call+' '+r.by+' '+fq(r.out)+' '+r.out+' '+r.acc).includes(q)))}
+const size=n=>n>1?Math.min(46,24+Math.sqrt(n)*3.6):18;
+// Sites too close to tell apart at this zoom share one pin; zooming in separates them.
+function cluster(){groups=[];const s=[...shown].sort((a,b)=>b[1].length-a[1].length||a[0]-b[0]);
+ for(const[i,a]of s){const q=map.project([PL[i].lat,PL[i].lon]);
+  const g=groups.find(g=>q.distanceTo(g.q)<20);if(g){g.ids.push(i);g.n+=a.length}else groups.push({q,ids:[i],n:a.length,lat:PL[i].lat,lon:PL[i].lon})}
+ for(const g of groups){const c={};for(const i of g.ids)c[PL[i].name]=(c[PL[i].name]||0)+shown.get(i).length;g.name=Object.entries(c).sort((a,b)=>b[1]-a[1])[0][0]}
+ pins.clearLayers();for(const g of groups){const s=size(g.n),on=F.sel&&g.ids.some(i=>F.sel.includes(i));
+  L.marker([g.lat,g.lon],{icon:L.divIcon({className:'pin'+(g.ids.every(i=>PL[i].doubt)?' odd':'')+(on?' on':''),iconSize:[s,s],html:g.n>1?g.n:''}),title:g.name+(g.ids.length>1?' and nearby':'')+': '+g.n+(g.n>1?' repeaters':' repeater'),alt:g.name,riseOnHover:true,zIndexOffset:-g.n*20}).on('click',()=>pick(g.ids)).addTo(pins)}
+ labels()}
+function draw(fit){const M=match();shown=new Map();for(const r of M)(shown.get(r.p)||shown.set(r.p,[]).get(r.p)).push(r);
+ if(F.sel){F.sel=F.sel.filter(i=>shown.has(i));if(!F.sel.length)F.sel=null}
+ if(fit&&shown.size&&$('q').value.trim())map.fitBounds([...shown.keys()].map(i=>[PL[i].lat,PL[i].lon]),{maxZoom:11,padding:[50,50],animate:false});
+ document.querySelectorAll('#bands button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b===F.band));
+ cluster();list();
+ try{localStorage.setItem('wwrpt',JSON.stringify({band:F.band,q:$('q').value,mode:$('mode').value}))}catch(e){}}
+function pick(ids){F.sel=[...ids];cluster();list();$('list').scrollTop=0;if(innerWidth<=760)$('list').scrollIntoView({block:'start'})}
+function labels(){labs.clearLayers();const z=map.getZoom(),sz=map.getSize(),box=[];
+ const hit=(x,y,w,h)=>box.some(b=>x<b[2]&&x+w>b[0]&&y<b[3]&&y+h>b[1]);
+ const pt=(a,b)=>map.latLngToContainerPoint([a,b]),inside=q=>q.x>0&&q.y>0&&q.x<sz.x&&q.y<sz.y;
+ for(const g of groups){const q=pt(g.lat,g.lon),s=size(g.n)/2;box.push([q.x-s,q.y-s,q.x+s,q.y+s])}
+ const put=(la,lo,t,dy,cls,w)=>{const q=pt(la,lo);if(!inside(q))return;const x=q.x-w/2,y=q.y+dy;if(x<2||x+w>sz.x-2||hit(x,y,w,18))return;box.push([x-3,y,x+w+3,y+18]);
+  L.marker([la,lo],{interactive:false,keyboard:false,icon:L.divIcon({className:cls,html:esc(t),iconSize:[w,18],iconAnchor:[w/2,-dy]})}).addTo(labs)};
+ const said=new Set();for(const g of [...groups].sort((x,y)=>y.n-x.n)){if(said.has(g.name))continue;const k=box.length;put(g.lat,g.lon,g.name,size(g.n)/2+1,'lb p',g.name.length*7.6+4);if(box.length>k)said.add(g.name)}
+ for(const c of D.cities)if(!said.has(c[0])&&c[3]>(z<8?60000:z<9?15000:z<10?3000:0))put(c[1],c[2],c[0],-9,'lb',c[0].length*7.4+4);
+ for(const r of D.roads){if(!r[1]||r[0]>(z<8?0:z<9.5?1:2))continue;let n=0;for(const l of r[2]){const v=l.filter(p=>inside(pt(p[0],p[1])));if(v.length<8&&l.length>8||n>1)continue;const p=v[v.length>>1];if(p){put(p[0],p[1],r[1],-9,'sh',r[1].length*8+8);n++}}}}
+const row=r=>{const d=+(r.inp-r.out).toFixed(4),u=[r.mode||'Mode not listed',r.call,r.by&&r.by!==r.call?r.by:''].filter(Boolean).map(esc).join(', ');
+ return `<div class="r"><div><b>${fq(r.out)}</b><small>${d?(d>0?'+':'−')+Math.abs(d)+' MHz':'Same in and out'}</small></div><div>${esc(r.acc||'No tone listed')}<small>${u}</small>${r.old?`<small>Coordination expired ${esc(r.exp)}</small>`:''}</div></div>`};
+function list(){const n=x=>x+(x===1?' repeater':' repeaters'),el=$('list');
+ const grp=i=>{const p=PL[i],on=F.sel&&F.sel.includes(i);return `<h2><button type="button" data-p="${i}">${esc(p.name)}</button></h2><p class="note">${esc(p.area)}${on?`. <a href="https://www.google.com/maps/search/?api=1&amp;query=${p.lat},${p.lon}" target="_blank" rel="noopener">Open in Google Maps</a>`:''}</p>${p.doubt?'<p class="note"><b>Listed far from this place.</b> The position may be blurred or a typing error.</p>':''}`+[...shown.get(i)].sort((a,b)=>a.out-b.out).map(row).join('')};
+ const c=map.getCenter(),near=ids=>ids.sort((x,y)=>c.distanceTo([PL[x].lat,PL[x].lon])-c.distanceTo([PL[y].lat,PL[y].lon]));
+ const warn='Some positions are deliberately inexact, by up to 50 miles, at the owner’s request. WWARA does not say which. Dashed pins are listed far from the place they name.';
+ if(F.sel){el.innerHTML=`<div class="row"><button type="button" id="back">Back to all in view</button></div>`+[...F.sel].map(grp).join('')+`<p class="note" style="margin-top:24px">${warn}</p>`;return}
+ const b=map.getBounds(),v=near([...shown.keys()].filter(i=>b.contains([PL[i].lat,PL[i].lon]))),k=v.reduce((s,i)=>s+shown.get(i).length,0);
+ el.innerHTML=`<p id="sum">${n(k)} in view, nearest the map center first. ${warn}</p>`+v.map(grp).join('')+`<p class="note" style="margin-top:24px">WWARA list dated __SNAPSHOT__. Data © WWARA; do not redistribute without its written permission. Check with WWARA before programming a radio.</p>`}
+$('list').addEventListener('click',e=>{const p=e.target.closest('[data-p]');if(p){const i=+p.dataset.p;F.sel=[i];map.setView([PL[i].lat,PL[i].lon],Math.max(map.getZoom(),10.5),{animate:false});pick([i])}else if(e.target.id==='back'){F.sel=null;draw()}});
+$('bands').addEventListener('click',e=>{if(e.target.dataset.b){F.band=e.target.dataset.b;draw()}});
+let t;$('q').addEventListener('input',()=>{clearTimeout(t);F.sel=null;t=setTimeout(()=>draw(true),250)});
+$('mode').addEventListener('change',()=>draw());
+map.on('moveend resize',()=>{cluster();if(!F.sel)list()});
+draw();
+}
+</script></body></html>
