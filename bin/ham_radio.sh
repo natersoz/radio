@@ -65,10 +65,14 @@ var_munge PYTHONPATH /opt/hamlib/lib/python3.12/site-packages after
 
 cd ${RADIO_ROOT}
 
-for dev in /dev/cu.SLAB_USBtoUART*(N); do
-    [[ -e "$dev" ]] || continue
-    port_number="${dev##*/cu.SLAB_USBtoUART}"
-    echo "Found device: $dev (number=${port_number})"
+# The FT-DX10 has two USB serial ports; only the Enhanced port carries CAT.
+# The Apple driver's device names end in the USB interface number:
+# 0 is the Enhanced port, 1 is the Standard port. The Silicon Labs driver's
+# names (cu.SLAB_USBtoUART*) do not tell which port is which.
+cat_port=""
+for dev in /dev/cu.usbserial-*0(N); do
+    echo "Found CAT device: $dev"
+    [[ -z "${cat_port}" ]] && cat_port="$dev"
 done
 
 # Check if hamlib rigctld is running. If not, start rigctld.
@@ -77,9 +81,11 @@ if [[ "${rigctld_pid}" != "" ]] ; then
     echo "rigctld is Running:"
     ps ax ${rigctld_pid}
     echo ""
+elif [[ -z "${cat_port}" ]] ; then
+    echo "No CAT serial port found: is the radio connected and powered on?"
 else
-    echo "starting rigctld"
-    rigctld -m 1042 -r /dev/cu.SLAB_USBtoUART${port_number} -t 4532 &
+    echo "starting rigctld on ${cat_port}"
+    rigctld -m 1042 -r "${cat_port}" -T 127.0.0.1 -t 4532 &
     ps ax |grep rigctld ${rigctld_pid} |grep -v grep
 fi
 
@@ -92,4 +98,4 @@ alias rc='rigchk'
 alias rk='rig_kill.sh'
 
 # This script is sourced (alias hr): don't leave helper variables in the shell.
-unset value HR_VENV HR_PYTHON HR_REQUIREMENTS not1mm_url dev port_number rigctld_pid
+unset value HR_VENV HR_PYTHON HR_REQUIREMENTS not1mm_url dev cat_port rigctld_pid
