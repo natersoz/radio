@@ -1,12 +1,23 @@
 #!/bin/zsh
-# kill rigctrld
+# kill rigctld
 
-# Check if hamlib rigctld is running. If it is, kill it.
-rigctld_pid=`pgrep -x rigctld`
-if [[ "${rigctld_pid}" != "" ]] ; then
-    echo "killing rigctld:"
-    ps ax ${rigctld_pid}
-    kill -9 ${rigctld_pid}
-else
-    echo "rigctrld is not running, not kilt"
+# Ask rigctld to exit, so that it can close the radio's serial port.
+# If it is still running after 5 seconds, force it with kill -9.
+rigctld_pids=(`pgrep -x rigctld`)
+if (( ${#rigctld_pids} == 0 )) ; then
+    echo "rigctld is not running, not kilt"
+    exit 0
 fi
+
+echo "killing rigctld:"
+ps -o pid,stat,time,command -p ${(j:,:)rigctld_pids}
+kill ${rigctld_pids}
+
+for i in {1..10} ; do
+    sleep 0.5
+    rigctld_pids=(`pgrep -x rigctld`)
+    (( ${#rigctld_pids} == 0 )) && exit 0
+done
+
+echo "rigctld is still running, using kill -9: ${rigctld_pids}"
+kill -9 ${rigctld_pids}
