@@ -59,6 +59,10 @@ export PATH
 var_munge PATH /opt/hamlib/bin          after
 # var_print PATH | tr ':' '\n'
 
+# Note: The venv 'hr' is based on python 3.12.
+export PYTHONPATH
+var_munge PYTHONPATH /opt/hamlib/lib/python3.12/site-packages after
+
 cd ${RADIO_ROOT}
 
 for dev in /dev/cu.SLAB_USBtoUART*(N); do
@@ -74,7 +78,7 @@ if [[ "${rigctld_pid}" != "" ]] ; then
     ps ax ${rigctld_pid}
     echo ""
 else
-    echo "starting rigctrld"
+    echo "starting rigctld"
     rigctld -m 1042 -r /dev/cu.SLAB_USBtoUART${port_number} -t 4532 &
     ps ax |grep rigctld ${rigctld_pid} |grep -v grep
 fi
